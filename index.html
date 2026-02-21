@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Тест: Какой вид спорта вам подходит?</title>
+<style>
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #f0f8ff, #ffffff);
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+h1 {
+    text-align: center;
+    color: #0073e6;
+}
+.question {
+    background: #e6f2ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+}
+.question p { font-weight: bold; }
+.options label {
+    display: block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #0073e6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #005bb5;
+}
+.result {
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: #0073e6;
+}
+</style>
+</head>
+<body>
+
+<h1>Какой вид спорта вам подходит?</h1>
+
+<form id="quiz">
+
+<!-- 20 вопросов -->
+<div class="question"><p>1. Вы предпочитаете тренироваться:</p>
+<label><input type="radio" name="q1" value="run,cycling,tennis"> В одиночку</label>
+<label><input type="radio" name="q1" value="football,basketball"> В команде</label>
+<label><input type="radio" name="q1" value="power"> В зале</label></div>
+
+<div class="question"><p>2. Ваша цель:</p>
+<label><input type="radio" name="q2" value="power"> Сила</label>
+<label><input type="radio" name="q2" value="run,cycling"> Выносливость</label>
+<label><input type="radio" name="q2" value="swimming,art_martial"> Гибкость</label></div>
+
+<div class="question"><p>3. Любите ли вы скорость?</p>
+<label><input type="radio" name="q3" value="basketball,football,run"> Да</label>
+<label><input type="radio" name="q3" value="swimming,power"> Нет</label></div>
+
+<div class="question"><p>4. Предпочитаете тренироваться:</p>
+<label><input type="radio" name="q4" value="run"> На улице</label>
+<label><input type="radio" name="q4" value="swimming"> В воде</label>
+<label><input type="radio" name="q4" value="power"> В зале</label></div>
+
+<div class="question"><p>5. Ваша любимая атмосфера:</p>
+<label><input type="radio" name="q5" value="team"> Шумная, командная</label>
+<label><input type="radio" name="q5" value="individual"> Спокойная, индивидуальная</label>
+<label><input type="radio" name="q5" value="run"> Динамичная, активная</label></div>
+
+<div class="question"><p>6. Вы любите соревнования?</p>
+<label><input type="radio" name="q6" value="football,basketball,tennis"> Да</label>
+<label><input type="radio" name="q6" value="run,cycling"> Иногда</label>
+<label><input type="radio" name="q6" value="swimming,power,art_martial"> Нет</label></div>
+
+<div class="question"><p>7. Что для вас важнее?</p>
+<label><input type="radio" name="q7" value="run,cycling"> Выносливость</label>
+<label><input type="radio" name="q7" value="power"> Сила</label>
+<label><input type="radio" name="q7" value="swimming,art_martial"> Гибкость</label></div>
+
+<div class="question"><p>8. Вам нравится вода?</p>
+<label><input type="radio" name="q8" value="swimming"> Да</label>
+<label><input type="radio" name="q8" value="run,basketball"> Нет</label></div>
+
+<div class="question"><p>9. Вы любите командную игру?</p>
+<label><input type="radio" name="q9" value="football,basketball"> Да</label>
+<label><input type="radio" name="q9" value="tennis,run"> Нет</label></div>
+
+<div class="question"><p>10. Предпочтительный ритм тренировки:</p>
+<label><input type="radio" name="q10" value="run,cycling"> Быстрый</label>
+<label><input type="radio" name="q10" value="power,swimming"> Средний</label>
+<label><input type="radio" name="q10" value="art_martial,tennis"> Разнообразный</label></div>
+
+<div class="question"><p>11. Ваши физические цели:</p>
+<label><input type="radio" name="q11" value="power"> Наращивание силы</label>
+<label><input type="radio" name="q11" value="run,cycling"> Выносливость</label>
+<label><input type="radio" name="q11" value="swimming,art_martial"> Гибкость и координация</label></div>
+
+<div class="question"><p>12. Предпочтительный вид движения:</p>
+<label><input type="radio" name="q12" value="run,cycling"> Бег, вело</label>
+<label><input type="radio" name="q12" value="football,basketball"> Командная игра</label>
+<label><input type="radio" name="q12" value="tennis,art_martial"> Индивидуальные виды</label></div>
+
+<div class="question"><p>13. Вы любите активные игры?</p>
+<label><input type="radio" name="q13" value="football,basketball,tennis"> Да</label>
+<label><input type="radio" name="q13" value="run,cycling"> Иногда</label>
+<label><input type="radio" name="q13" value="swimming,power,art_martial"> Нет</label></div>
+
+<div class="question"><p>14. Какой ритм тренировок вам ближе?</p>
+<label><input type="radio" name="q14" value="run"> Постоянная динамика</label>
+<label><input type="radio" name="q14" value="power"> Медленный, но интенсивный</label>
+<label><input type="radio" name="q14" value="swimming,cycling"> Равномерный</label></div>
+
+<div class="question"><p>15. Предпочтительное время тренировки:</p>
+<label><input type="radio" name="q15" value="run,cycling"> Утро</label>
+<label><input type="radio" name="q15" value="power,art_martial"> Вечер</label>
+<label><input type="radio" name="q15" value="swimming,tennis"> Любое</label></div>
+
+<div class="question"><p>16. Вам нравится соревнование с самим собой?</p>
+<label><input type="radio" name="q16" value="run,cycling,swimming"> Да</label>
+<label><input type="radio" name="q16" value="football,basketball"> Иногда</label>
+<label><input type="radio" name="q16" value="power,art_martial,tennis"> Нет</label></div>
+
+<div class="question"><p>17. Как вы относитесь к контактным видам спорта?</p>
+<label><input type="radio" name="q17" value="art_martial"> Люблю</label>
+<label><input type="radio" name="q17" value="football,basketball"> Иногда</label>
+<label><input type="radio" name="q17" value="swimming,run,power"> Не люблю</label></div>
+
+<div class="question"><p>18. Какой темп тренировок вам ближе?</p>
+<label><input type="radio" name="q18" value="run,cycling"> Быстрый</label>
+<label><input type="radio" name="q18" value="swimming,tennis"> Средний</label>
+<label><input type="radio" name="q18" value="power,art_martial"> Медленный</label></div>
+
+<div class="question"><p>19. Что вам важнее всего?</p>
+<label><input type="radio" name="q19" value="run,cycling"> Выносливость</label>
+<label><input type="radio" name="q19" value="power"> Сила</label>
+<label><input type="radio" name="q19" value="swimming,art_martial,tennis"> Координация и гибкость</label></div>
+
+<div class="question"><p>20. Где вам удобнее тренироваться?</p>
+<label><input type="radio" name="q20" value="run,cycling"> На улице</label>
+<label><input type="radio" name="q20" value="swimming"> В воде</label>
+<label><input type="radio" name="q20" value="power,tennis,art_martial"> В зале</label></div>
+
+<button type="button" onclick="showResult()">Узнать результат</button>
+</form>
+
+<div class="result" id="result"></div>
+
+<script>
+function showResult() {
+    let scores = {
+        run:0, swimming:0, football:0, basketball:0,
+        art_martial:0, tennis:0, power:0, cycling:0
+    };
+
+    const answers = document.querySelectorAll('input[type=radio]:checked');
+    answers.forEach(a => {
+        a.value.split(',').forEach(s => { scores[s]++; });
+    });
+
+    let max = Object.keys(scores).reduce((a,b)=>scores[a]>scores[b]?a:b);
+
+    let sportText = {
+        run:"🏃 Вам подходит бег",
+        swimming:"🏊 Вам подходит плавание",
+        football:"⚽ Вам подходит футбол",
+        basketball:"🏀 Вам подходит баскетбол",
+        art_martial:"🥋 Вам подходят боевые искусства",
+        tennis:"🎾 Вам подходит теннис",
+        power:"🏋️ Вам подходит силовой спорт",
+        cycling:"🚴 Вам подходит велоспорт"
+    };
+
+    document.getElementById("result").innerText = sportText[max];
+}
+</script>
+
+</body>
+</html>
